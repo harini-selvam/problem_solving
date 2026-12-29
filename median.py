@@ -6,10 +6,10 @@ def findMedian(arr):
     # Write your code here
     for i in range(0,len(arr)-1):
         for j in range(len(arr)-1):
-            if arr[j]>arr[j]:
+            if arr[j]>arr[j+1]:
                 t = arr[j]
                 arr[j] = arr[j+1]
                 arr[j+1] = t
     median = len(arr)//2
-    return median
+    return arr(median)
 print(findMedian([0,1,2,4,6,5,3]))
